@@ -1,0 +1,14 @@
+html
+	head
+		title= title
+	body
+		h1= message
+		form(action="/api/enlace" method="POST")
+			input(type="text" name="enlace" placeholder="Enlace")
+			br
+			input(type="text" name="descripcion" placeholder="Descripción")
+			br
+			input(type="datetime-local" name="fecha")
+			br
+			input(type="submit")
+		p= message_submit
